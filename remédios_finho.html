@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Planilha de Remédios - Patrulha Canina</title>
+<style>
+  body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(180deg, #ffffff, #cce5ff);
+    margin: 0; padding: 0;
+    color: #003366;
+    font-size: 20px;
+  }
+  header {
+    background: #cc0000;
+    text-align: center;
+    padding: 20px 10px;
+    border-bottom: 6px solid #000080;
+  }
+  header img {
+    max-width: 280px;
+    height: auto;
+  }
+  .container {
+    max-width: 800px;
+    background: #ffffff;
+    margin: 30px auto;
+    padding: 30px 40px;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+  h1 {
+    text-align: center;
+    color: #cc0000;
+    margin-bottom: 25px;
+    font-weight: 900;
+    font-size: 36px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+  .foto-paciente {
+    text-align: center;
+    margin-bottom: 35px;
+  }
+  .foto-paciente img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 6px solid #cc0000;
+    object-fit: cover;
+    box-shadow: 0 0 18px #660000;
+  }
+  .foto-paciente p {
+    margin-top: 10px;
+    color: #333;
+    font-size: 20px;
+    font-weight: normal;
+    text-transform: none;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-weight: 700;
+    font-size: 24px;
+  }
+  th, td {
+    border: 3px solid #003366;
+    padding: 16px 20px;
+    text-align: center;
+  }
+  thead th {
+    background: #003366;
+    color: #ffffff;
+    text-transform: uppercase;
+  }
+  tbody tr:nth-child(odd) {
+    background: #ffe6e6;
+  }
+  tbody tr:nth-child(even) {
+    background: #cce5ff;
+  }
+  input[type="checkbox"] {
+    width: 26px;
+    height: 26px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header>
+<img src ="https://i.imgur.com/peei8aZ.jpeg"/>
+</header>
+
+<div class="container">
+  <h1>Planilha de Remédios</h1>
+
+  <div class="foto-paciente">
+    <img src ="https://i.imgur.com/MemWFFB.jpeg"/>
+    <p>Foto do finho</p>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>HORÁRIO DIPIRONA (6/6H)</th>
+        <th>TOMOU?</th>
+        <th>HORÁRIO IBUROFENO (8/8H)</th>
+        <th>TOMOU?</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>18:00</td>
+        <td><input type="checkbox" /></td>
+        <td>16:20</td>
+        <td><input type="checkbox" /></td>
+      </tr>
+      <tr>
+        <td>00:00</td>
+        <td><input type="checkbox" /></td>
+        <td>00:20</td>
+        <td><input type="checkbox" /></td>
+      </tr>
+      <tr>
+        <td>06:00</td>
+        <td><input type="checkbox" /></td>
+        <td>08:20</td>
+        <td><input type="checkbox" /></td>
+      </tr>
+      <tr>
+        <td>12:00</td>
+        <td><input type="checkbox" /></td>
+        <td>16:20</td>
+        <td><input type="checkbox" /></td>
+      </tr>
+      <tr>
+        <td>18:00</td>
+        <td><input type="checkbox" /></td>
+        <td>00:20</td>
+        <td><input type="checkbox" /></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>
